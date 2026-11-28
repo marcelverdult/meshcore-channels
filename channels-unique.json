@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:14:32Z",
+  "generated_at": "2026-11-28T17:14:51Z",
   "license": "CC0-1.0",
   "channels": [
     {
@@ -587,6 +587,10 @@
       "description": "Automatic situation alerts such as fires."
     },
     {
+      "channel": "#alert-torino",
+      "description": "Alert Torino"
+    },
+    {
       "channel": "#alertmpk",
       "description": "Alertmpk"
     },
@@ -617,6 +621,10 @@
     {
       "channel": "#allgaeu",
       "description": "Allgaeu region"
+    },
+    {
+      "channel": "#allgaue",
+      "description": "Allgäu"
     },
     {
       "channel": "#allr",
@@ -2951,6 +2959,10 @@
       "description": "deurne"
     },
     {
+      "channel": "#deutsch",
+      "description": "Deutsch"
+    },
+    {
       "channel": "#deutschland",
       "description": "deutschland"
     },
@@ -4659,6 +4671,10 @@
       "description": "gr57"
     },
     {
+      "channel": "#grafschaft-mesh",
+      "description": "Grafschaft Mesh"
+    },
+    {
       "channel": "#grappen",
       "description": "grappen"
     },
@@ -5297,6 +5313,10 @@
     {
       "channel": "#humebot",
       "description": "Humebot"
+    },
+    {
+      "channel": "#hunebedronde",
+      "description": "Hunebedronde"
     },
     {
       "channel": "#hungary",
@@ -6781,6 +6801,10 @@
     {
       "channel": "#marktplaats",
       "description": "marktplaats"
+    },
+    {
+      "channel": "#marktplatz",
+      "description": "Marktplatz"
     },
     {
       "channel": "#marlo",
@@ -8491,6 +8515,10 @@
       "description": "ov"
     },
     {
+      "channel": "#ov-t12",
+      "description": "DARC OV T12 Sonthofen-Oberallgäu"
+    },
+    {
       "channel": "#overath",
       "description": "overath"
     },
@@ -8801,6 +8829,10 @@
     {
       "channel": "#ping-bw",
       "description": "ping-bw"
+    },
+    {
+      "channel": "#ping-mitte",
+      "description": "Ping Mitte"
     },
     {
       "channel": "#ping-pong",
@@ -9207,6 +9239,10 @@
       "description": "q03"
     },
     {
+      "channel": "#q17-bliesgau",
+      "description": "DARC OV Q17 Bliesgau"
+    },
+    {
       "channel": "#qdbbot",
       "description": "Qdbbot"
     },
@@ -9517,6 +9553,10 @@
     {
       "channel": "#rfdx",
       "description": "rfdx"
+    },
+    {
+      "channel": "#rfdxmesh",
+      "description": "RFDX Mesh"
     },
     {
       "channel": "#rfu",
@@ -11019,6 +11059,10 @@
       "description": "test-bw"
     },
     {
+      "channel": "#test-bw-str",
+      "description": "test-bw-str"
+    },
+    {
       "channel": "#test-channel",
       "description": "Test Channel"
     },
@@ -11285,6 +11329,10 @@
     {
       "channel": "#tokyo",
       "description": "tokyo"
+    },
+    {
+      "channel": "#torino",
+      "description": "Torino"
     },
     {
       "channel": "#toronto",
@@ -12195,6 +12243,10 @@
       "description": "German Wine Route"
     },
     {
+      "channel": "#weiterstadt",
+      "description": "Weiterstadt"
+    },
+    {
       "channel": "#wellington",
       "description": "wellington"
     },
@@ -12241,6 +12293,10 @@
     {
       "channel": "#westland",
       "description": "westland"
+    },
+    {
+      "channel": "#westpfalz",
+      "description": "Westpfalz"
     },
     {
       "channel": "#westseattle",

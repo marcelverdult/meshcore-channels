@@ -75,10 +75,10 @@ maintainers and the build automation.
 
 <!-- channels:auto-status:begin -->
 
-- Last build: `2026-11-28T17:14:32Z`
+- Last build: `2026-11-28T17:14:51Z`
 - Roots: 252
-- Channels: 3841
-- Unique channels: 3238
+- Channels: 3855
+- Unique channels: 3252
 
 <!-- channels:auto-status:end -->
 
