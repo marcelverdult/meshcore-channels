@@ -3,6 +3,10 @@
   "name": "Italy",
   "channels": [
     {
+      "channel": "#alert-torino",
+      "description": "Alert Torino"
+    },
+    {
       "channel": "#bot",
       "description": "Robots lives here"
     },
@@ -45,6 +49,10 @@
     {
       "channel": "#test-test",
       "description": "Test Test"
+    },
+    {
+      "channel": "#torino",
+      "description": "Torino"
     },
     {
       "channel": "#trieste",

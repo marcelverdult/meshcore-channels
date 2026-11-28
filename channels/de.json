@@ -43,6 +43,10 @@
       "description": "Allgaeu region"
     },
     {
+      "channel": "#allgaue",
+      "description": "Allgäu"
+    },
+    {
       "channel": "#altes-land",
       "description": "Altes Land"
     },
@@ -379,6 +383,10 @@
       "description": "Detmold"
     },
     {
+      "channel": "#deutsch",
+      "description": "Deutsch"
+    },
+    {
       "channel": "#deutschland",
       "description": "deutschland"
     },
@@ -557,6 +565,10 @@
     {
       "channel": "#gotha",
       "description": "Gotha"
+    },
+    {
+      "channel": "#grafschaft-mesh",
+      "description": "Grafschaft Mesh"
     },
     {
       "channel": "#groetzingen",
@@ -787,6 +799,10 @@
       "description": "3D printing, laser cutting, CNC"
     },
     {
+      "channel": "#marktplatz",
+      "description": "Marktplatz"
+    },
+    {
       "channel": "#mc-radar",
       "description": "Kanal zur Ausbreitungsmessung; Observer tragen Empfang auf mc-radar.woodwar.com ein"
     },
@@ -943,6 +959,10 @@
       "description": "alles was zu Ostfriesland gehört"
     },
     {
+      "channel": "#ov-t12",
+      "description": "DARC OV T12 Sonthofen-Oberallgäu"
+    },
+    {
       "channel": "#packetradio",
       "description": "Packetradio"
     },
@@ -963,6 +983,10 @@
       "description": "Ping/pong tests with bot responses"
     },
     {
+      "channel": "#ping-mitte",
+      "description": "Ping Mitte"
+    },
+    {
       "channel": "#ploen",
       "description": "Ploen"
     },
@@ -973,6 +997,10 @@
     {
       "channel": "#potsdam",
       "description": "Potsdam"
+    },
+    {
+      "channel": "#q17-bliesgau",
+      "description": "DARC OV Q17 Bliesgau"
     },
     {
       "channel": "#radebeul",
@@ -997,6 +1025,10 @@
     {
       "channel": "#reutlingen",
       "description": "Reutlingen region"
+    },
+    {
+      "channel": "#rfdxmesh",
+      "description": "RFDX Mesh"
     },
     {
       "channel": "#rhein-main",
@@ -1171,6 +1203,10 @@
       "description": "Hardware testing; supports local/lokal scope"
     },
     {
+      "channel": "#test-bw-str",
+      "description": "test-bw-str"
+    },
+    {
       "channel": "#test123",
       "description": "Test123"
     },
@@ -1255,8 +1291,16 @@
       "description": "German Wine Route"
     },
     {
+      "channel": "#weiterstadt",
+      "description": "Weiterstadt"
+    },
+    {
       "channel": "#westerwald",
       "description": "Westerwald region"
+    },
+    {
+      "channel": "#westpfalz",
+      "description": "Westpfalz"
     },
     {
       "channel": "#wetter",
