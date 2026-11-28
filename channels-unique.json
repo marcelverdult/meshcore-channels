@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T15:24:44Z",
+  "generated_at": "2026-11-28T17:14:32Z",
   "license": "CC0-1.0",
   "channels": [
     {
@@ -10685,6 +10685,10 @@
     {
       "channel": "#suedbaden",
       "description": "suedbaden"
+    },
+    {
+      "channel": "#suedpfalz",
+      "description": "Südpfalz - southern and southeastern parts of Palatinate region"
     },
     {
       "channel": "#suffolk",
